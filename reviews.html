@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reviews | RAH-E-RAVAAN</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header and navigation (same on every page) -->
+  <header class="site-header">
+    <a class="brand" href="../index.html">RAH-E-RAVAAN</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="trips.html">Upcoming Trips</a>
+      <a href="register.html">Register</a>
+      <a href="reviews.html" class="active">Reviews</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Traveller Reviews</h1>
+    <p class="note">
+      The reviews below are sample reviews written by our team for this class project.
+    </p>
+
+    <!-- Review list: new reviews are added here by js/reviews.js -->
+    <div id="reviewList">
+      <div class="box">
+        <h3>Ayesha K. - Kalam</h3>
+        <p>Rating: 5 out of 5 stars</p>
+        <p>
+          The snow in Kalam was unreal. The hotel was warm, the food was great and the
+          group leaders took good care of everyone.
+        </p>
+      </div>
+      <div class="box">
+        <h3>Hamza R. - Kaghan Valley (Sharan)</h3>
+        <p>Rating: 5 out of 5 stars</p>
+        <p>
+          Bonfire night and the jeep ride were the best parts. Well organised from
+          start to finish.
+        </p>
+      </div>
+      <div class="box">
+        <h3>Sana M. - Mushkpuri</h3>
+        <p>Rating: 4 out of 5 stars</p>
+        <p>
+          A perfect one-day escape from university stress. The lantern night was
+          beautiful. We only wished the trip was longer.
+        </p>
+      </div>
+      <div class="box">
+        <h3>Bilal A. - Shogran (Siri Paye)</h3>
+        <p>Rating: 5 out of 5 stars</p>
+        <p>
+          Siri Paye breakfast in the snow is something I will never forget. Great
+          value for the price.
+        </p>
+      </div>
+      <div class="box">
+        <h3>Fatima Z. - Kalam</h3>
+        <p>Rating: 4 out of 5 stars</p>
+        <p>
+          Friendly team, clear communication and lovely photo spots. I am already
+          planning to join the next trip.
+        </p>
+      </div>
+    </div>
+
+    <h2>Add Your Review</h2>
+    <div class="box">
+      <form id="reviewForm">
+        <label for="reviewName">Your Name</label>
+        <input type="text" id="reviewName" placeholder="Your name">
+
+
+        <label for="reviewRating">Rating</label>
+        <select id="reviewRating">
+          <option value="5">5 stars - Excellent</option>
+          <option value="4">4 stars - Very good</option>
+          <option value="3">3 stars - Good</option>
+          <option value="2">2 stars - Fair</option>
+          <option value="1">1 star - Poor</option>
+        </select>
+
+        <label for="reviewText">Your Review</label>
+        <textarea id="reviewText" rows="4" placeholder="Tell us about your trip"></textarea>
+
+        <button type="submit">Add Review</button>
+        <p class="message" id="message"></p>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <p>&copy; 2026 RAH-E-RAVAAN | Founder: AMN Group | Co-Founder: IST Travel Society</p>
+  </footer>
+  <script src="../js/reviews.js"></script>
+
+</body>
+</html>
