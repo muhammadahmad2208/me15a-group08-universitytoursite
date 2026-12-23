@@ -33,7 +33,7 @@ video/intro.mp4
 ```
 
 ## Live Website
-https://YOUR-USERNAME.github.io/YOUR-REPOSITORY-NAME/
+https://muhammadahmad2208.github.io/me15a-group08-universitytoursite/
 
 ## Project Board
-PASTE-YOUR-PROJECT-BOARD-LINK-HERE
+https://github.com/users/muhammadahmad2208/projects/1/views/1
