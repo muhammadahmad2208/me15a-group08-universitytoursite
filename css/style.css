@@ -1,0 +1,75 @@
+/* RAH-E-RAVAAN - one stylesheet for every page */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eaf2f7;
+  color: #222;
+  line-height: 1.6;
+}
+img { max-width: 100%; }
+
+/* Header and menu */
+.site-header {
+  background: #14293d;
+  padding: 15px 30px;
+  text-align: center;
+}
+.brand { color: white; font-size: 24px; font-weight: bold; text-decoration: none; }
+.site-header nav { margin-top: 8px; }
+.site-header nav a { color: white; margin: 0 10px; text-decoration: none; }
+.site-header nav a.active { color: #e8a33d; font-weight: bold; }
+
+/* Main content */
+main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+.box {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+}
+
+/* Video */
+video { display: block; width: 100%; max-width: 800px; margin: 0 auto; background: black; }
+
+/* Pictures: a grid that fits the screen size */
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.photos figure { margin: 0; background: white; border: 1px solid #ccc; }
+.photos img { width: 100%; display: block; }
+.photos figcaption { padding: 8px; font-size: 14px; }
+.home-photos img { height: 180px; object-fit: cover; }
+
+/* Table */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; margin-bottom: 20px; }
+th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+th { background: #14293d; color: white; }
+
+/* Form */
+label { display: block; margin-top: 12px; font-weight: bold; }
+input[type="text"], input[type="email"], input[type="number"], select, textarea {
+  width: 100%; padding: 8px; font-size: 16px; box-sizing: border-box;
+}
+input[type="radio"] { margin-left: 10px; }
+button, .button {
+  background: #e8a33d;
+  color: #14293d;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 15px;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
+.message { color: red; font-weight: bold; }
+
+/* Footer */
+.site-footer { background: #14293d; color: white; text-align: center; padding: 15px; }
