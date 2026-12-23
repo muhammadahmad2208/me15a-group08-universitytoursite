@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | RAH-E-RAVAAN</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header and navigation (same on every page) -->
+  <header class="site-header">
+    <a class="brand" href="../index.html">RAH-E-RAVAAN</a>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="trips.html">Upcoming Trips</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Register for a Trip</h1>
+    <p>
+      Fill in the form below. Your details are not sent anywhere or stored in this
+      demo; you will just see a popup when the form is correct.
+    </p>
+
+    <div class="box">
+      <form id="registerForm" novalidate>
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="Your full name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="name@gmail.com">
+
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" placeholder="03001234567">
+
+        <label for="trip">Choose a Trip</label>
+        <select id="trip">
+          <option value="">-- Select a trip --</option>
+          <option value="Mushkpuri">Mushkpuri (1 day)</option>
+          <option value="Kaghan Valley (Sharan)">Kaghan Valley - Sharan (2 days, 1 night)</option>
+          <option value="Kalam">Kalam (3 days, 2 nights)</option>
+          <option value="Shogran (Siri Paye)">Shogran - Siri Paye (2 days, 1 night)</option>
+        </select>
+
+        <label for="persons">Number of Persons</label>
+        <input type="number" id="persons" value="1" min="1" max="10">
+
+        <label>Price Type</label>
+        <div class="radio-group">
+          <label><input type="radio" name="priceType" value="Early Bird"> Early Bird</label>
+          <label><input type="radio" name="priceType" value="Full Price"> Full Price</label>
+        </div>
+
+        <p class="message" id="message"></p>
+        <button type="submit">Register Now</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <p>&copy; 2026 RAH-E-RAVAAN | Founder: AMN Group | Co-Founder: IST Travel Society</p>
+  </footer>
+  <script src="../js/register.js"></script>
+
+</body>
+</html>
